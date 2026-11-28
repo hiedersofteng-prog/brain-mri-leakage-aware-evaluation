@@ -1,0 +1,3 @@
+dataset,raw_image_files,eligible_4class,within_duplicate_nonrepresentatives,exact_or_normalized_v4_exclusions,confirmed_near_v4_exclusions,ambiguous_manual_review_remaining,provisional_keep_before_manual_review,class_counts_provisional
+PRADEEP,10000,10000,0,0,0,0,10000,"{""glioma"": 2500, ""meningioma"": 2500, ""notumor"": 2500, ""pituitary"": 2500}"
+BDNEURO,5944,5941,0,3261,333,395,2347,"{""glioma"": 1059, ""meningioma"": 437, ""notumor"": 372, ""pituitary"": 479}"

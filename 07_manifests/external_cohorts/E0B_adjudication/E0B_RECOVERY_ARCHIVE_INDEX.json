@@ -1,0 +1,27 @@
+{
+  "protocol_id": "E0B-TARGETED-NEAR-DUPLICATE-ADJUDICATION-V2-DATAEXPORT",
+  "purpose": "Preserve provisional clean candidate datasets before Kaggle runtime expiration.",
+  "archives": [
+    {
+      "dataset": "PRADEEP",
+      "zip_file": "E0B_PRADEEP_PROVISIONAL_CLEAN_CANDIDATE.zip",
+      "image_count": 10000,
+      "ambiguous_review_images": 0,
+      "class_counts_json": "{\"glioma\": 2500, \"meningioma\": 2500, \"notumor\": 2500, \"pituitary\": 2500}",
+      "split_counts_json": "{\"test\": 1000, \"train\": 8000, \"validation\": 1000}",
+      "zip_size_bytes": 333189048,
+      "zip_sha256": "fc9286ac5c05ca25db0d9d694ea48dde30f9e3d4cabf184d45cb2462a4c82dc8"
+    },
+    {
+      "dataset": "BDNEURO",
+      "zip_file": "E0B_BDNEURO_PROVISIONAL_CLEAN_CANDIDATE.zip",
+      "image_count": 2347,
+      "ambiguous_review_images": 395,
+      "class_counts_json": "{\"glioma\": 1059, \"meningioma\": 437, \"notumor\": 372, \"pituitary\": 479}",
+      "split_counts_json": "{\"test\": 395, \"train\": 1631, \"validation\": 321}",
+      "zip_size_bytes": 26250337,
+      "zip_sha256": "6d01e3b518006ace4bbb15448d43b190cb1d1c03d9dfa2921af70351b7de7af4"
+    }
+  ],
+  "critical_warning": "These are recovery copies, not final locked external cohorts. Upload E0-B results for final adjudication before model inference."
+}

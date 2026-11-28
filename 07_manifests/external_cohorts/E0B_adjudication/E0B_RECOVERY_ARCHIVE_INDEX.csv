@@ -1,0 +1,3 @@
+dataset,zip_file,image_count,ambiguous_review_images,class_counts_json,split_counts_json,zip_size_bytes,zip_sha256
+PRADEEP,E0B_PRADEEP_PROVISIONAL_CLEAN_CANDIDATE.zip,10000,0,"{""glioma"": 2500, ""meningioma"": 2500, ""notumor"": 2500, ""pituitary"": 2500}","{""test"": 1000, ""train"": 8000, ""validation"": 1000}",333189048,fc9286ac5c05ca25db0d9d694ea48dde30f9e3d4cabf184d45cb2462a4c82dc8
+BDNEURO,E0B_BDNEURO_PROVISIONAL_CLEAN_CANDIDATE.zip,2347,395,"{""glioma"": 1059, ""meningioma"": 437, ""notumor"": 372, ""pituitary"": 479}","{""test"": 395, ""train"": 1631, ""validation"": 321}",26250337,6d01e3b518006ace4bbb15448d43b190cb1d1c03d9dfa2921af70351b7de7af4

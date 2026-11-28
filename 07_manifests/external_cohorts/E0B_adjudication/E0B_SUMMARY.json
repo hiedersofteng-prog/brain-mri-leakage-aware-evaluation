@@ -1,0 +1,43 @@
+{
+  "protocol_id": "E0B-TARGETED-NEAR-DUPLICATE-ADJUDICATION-V2-DATAEXPORT",
+  "auto_rule_A": {
+    "phash": 0,
+    "ncc": 0.995,
+    "edge_corr": 0.9
+  },
+  "auto_rule_B": {
+    "phash": 2,
+    "ncc": 0.998,
+    "edge_corr": 0.95
+  },
+  "ambiguous_thresholds": {
+    "ncc": 0.985,
+    "ssim": 0.96
+  },
+  "summary": [
+    {
+      "dataset": "PRADEEP",
+      "raw_image_files": 10000,
+      "eligible_4class": 10000,
+      "within_duplicate_nonrepresentatives": 0,
+      "exact_or_normalized_v4_exclusions": 0,
+      "confirmed_near_v4_exclusions": 0,
+      "ambiguous_manual_review_remaining": 0,
+      "provisional_keep_before_manual_review": 10000,
+      "class_counts_provisional": "{\"glioma\": 2500, \"meningioma\": 2500, \"notumor\": 2500, \"pituitary\": 2500}"
+    },
+    {
+      "dataset": "BDNEURO",
+      "raw_image_files": 5944,
+      "eligible_4class": 5941,
+      "within_duplicate_nonrepresentatives": 0,
+      "exact_or_normalized_v4_exclusions": 3261,
+      "confirmed_near_v4_exclusions": 333,
+      "ambiguous_manual_review_remaining": 395,
+      "provisional_keep_before_manual_review": 2347,
+      "class_counts_provisional": "{\"glioma\": 1059, \"meningioma\": 437, \"notumor\": 372, \"pituitary\": 479}"
+    }
+  ],
+  "model_inference_performed": false,
+  "status": "PROVISIONAL \u2014 upload results for final cohort lock"
+}
