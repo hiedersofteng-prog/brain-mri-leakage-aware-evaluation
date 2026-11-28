@@ -1,0 +1,23 @@
+{
+  "audit_version": "V3-REAUDIT-V1",
+  "v3_total_images": 6728,
+  "v3_split_counts": {
+    "train": 4272,
+    "test": 1372,
+    "validation": 1084
+  },
+  "v3_filename_fingerprints": {
+    "train": "f6b0be02dca111ac368c2e673eb5fe75c5c4bb489be81cf35981406de2eb75af",
+    "validation": "9dcb753f28ba768368d398b1d547b99e52f5ac4474064201a61e2035928ce2cb",
+    "test": "a412b60ea8ae40bd42fd14ab4fe3885dad08b8c12963f9eb8c08b01a2f0a190b"
+  },
+  "exact_cross_split_duplicate_groups": 0,
+  "phash_candidate_pairs": 6729,
+  "embedding_candidate_pairs": 976,
+  "strict_residual_cross_split_pairs": 0,
+  "strong_residual_cross_split_pairs": 234,
+  "historical_development_overlap_test_representatives": 65,
+  "study_model_loaded": false,
+  "test_performance_evaluated": false,
+  "recommended_next_action": "Do not evaluate the V3 test yet. Review residual strong/strict pairs. For the strongest final internal test claim, exclude test representatives whose underlying near-identical content appeared in V2 train/tuning during development."
+}
