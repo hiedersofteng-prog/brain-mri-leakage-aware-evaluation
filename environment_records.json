@@ -1,0 +1,95 @@
+{
+  "scope": "Original internal evaluation environment records, preserved as parsed JSON, plus checkpoint metadata and seed schedule; not a complete dependency lock.",
+  "internal_evaluation": {
+    "Custom CNN": {
+      "archive": "task_T_V4_FINAL_INTERNAL_TEST(1).zip",
+      "archive_sha256": "9bb4887612e6adfad91cfa9f890db1a6eac338cb2f66602293d1c8e21f4ae27c",
+      "environment_member": "task_T_V4_FINAL_INTERNAL_TEST/environment.json",
+      "recorded_environment": {
+        "python_version": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+        "platform": "Linux-6.18.55+-x86_64-with-glibc2.35",
+        "tensorflow_version": "2.20.0",
+        "numpy_version": "2.0.2",
+        "pandas_version": "2.3.3",
+        "gpu_devices": [
+          "PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')",
+          "PhysicalDevice(name='/physical_device:GPU:1', device_type='GPU')"
+        ]
+      },
+      "seed": 42
+    },
+    "ResNet50": {
+      "archive": "R50_T_V4_FINAL_INTERNAL_TEST(2).zip",
+      "archive_sha256": "3a01c7f52306d55eec96fc4c28e97709a362bf6548bf42e5c37459f49c825031",
+      "environment_member": "R50_T_V4_FINAL_INTERNAL_TEST/environment.json",
+      "recorded_environment": {
+        "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+        "platform": "Linux-6.18.48+-x86_64-with-glibc2.35",
+        "tensorflow": "2.20.0",
+        "numpy": "2.0.2",
+        "pandas": "2.3.3",
+        "gpus": [
+          "PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')",
+          "PhysicalDevice(name='/physical_device:GPU:1', device_type='GPU')"
+        ]
+      },
+      "seed": 42
+    },
+    "DenseNet121": {
+      "archive": "DN121_T_V4_FINAL_INTERNAL_TEST(2).zip",
+      "archive_sha256": "2f203588146e4c56f28b5c5486ef1d0df25d28d3609e3b5b72bed6ad49f6d0df",
+      "environment_member": "DN121_T_V4_FINAL_INTERNAL_TEST/environment.json",
+      "recorded_environment": {
+        "python": "3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]",
+        "platform": "Linux-6.18.48+-x86_64-with-glibc2.39",
+        "tensorflow": "2.20.0",
+        "numpy": "2.1.3",
+        "pandas": "2.3.3",
+        "gpus": [
+          "PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')",
+          "PhysicalDevice(name='/physical_device:GPU:1', device_type='GPU')"
+        ]
+      },
+      "seed": 42
+    }
+  },
+  "original_checkpoint_metadata": [
+    {
+      "label": "Custom CNN",
+      "experiment_id": "N-D-SGD-LR0020",
+      "keras_version": "3.13.2",
+      "saved_at": "2026-10-01@11:15:09",
+      "sha256": "83da4c97def17b448253e90a0fc2609308433eca3b0d13eef308a2242d0b8e4f"
+    },
+    {
+      "label": "ResNet50",
+      "experiment_id": "R50-FT-LR00010",
+      "keras_version": "3.13.2",
+      "saved_at": "2026-10-02@08:38:16",
+      "sha256": "9b6b0d0b38b65b8c9b667dc2ec9632f5ac1be55e2193ee9374315df57fcd309c"
+    },
+    {
+      "label": "DenseNet121",
+      "experiment_id": "DN121-FT-LR00001",
+      "keras_version": "3.13.2",
+      "saved_at": "2026-10-02@15:26:10",
+      "sha256": "89846375c935ada3f188dc5b2da123396e75a4e93d7099b99c868e69bc7953f0"
+    }
+  ],
+  "stability_seeds": [
+    42,
+    84061,
+    83758,
+    96248,
+    82571,
+    87287,
+    60968,
+    7722,
+    79231,
+    50875
+  ],
+  "seed_sources": [
+    "LOCKED_Task_N_Phase_D_Record(1).md",
+    "B1_Gate1_Verified_Preflight_and_Inference_Package(1).zip: Gate1_4_ResNet50_10Seed_Verification_2026-11-16.txt and Gate1_4_DenseNet121_10Seed_Archive_Verification_2026-11-16.txt"
+  ]
+}

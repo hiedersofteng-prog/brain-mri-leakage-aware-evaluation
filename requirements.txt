@@ -1,0 +1,14 @@
+# Starting dependency list: Python 3.12 original CNN/ResNet50 internal evaluation profile.
+# Not a complete historical environment lock; installation has not been tested.
+# See ENVIRONMENT.md for different Python/NumPy/TF profiles and scope.
+tensorflow==2.20.0
+numpy==2.0.2
+pandas==2.3.3
+# Versions not recovered; dependencies observed in available notebooks.
+scikit-learn
+scipy
+Pillow
+matplotlib
+opencv-python
+scikit-image
+kagglehub
