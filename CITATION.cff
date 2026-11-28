@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these research materials, please cite the archived software version used."
+title: "Brain MRI Leakage-Aware Evaluation: Research Code and Reproducibility Materials"
+type: software
+authors:
+  - family-names: "Soramairy"
+    given-names: "Haidar Mahmoud"
+  - family-names: "Güney"
+    given-names: "Hüseyin"
+version: "1.0.0"
+repository-code: "https://github.com/hiedersofteng-prog/brain-mri-leakage-aware-evaluation"
+license: MIT
+abstract: "Research code and reproducibility materials for brain tumor MRI classification, leakage-aware dataset preparation, cross-dataset overlap screening, external evaluation, calibration, and computational complexity analysis."
+keywords:
+  - brain MRI
+  - brain tumor classification
+  - data leakage
+  - external validation
+  - calibration
+  - reproducibility
