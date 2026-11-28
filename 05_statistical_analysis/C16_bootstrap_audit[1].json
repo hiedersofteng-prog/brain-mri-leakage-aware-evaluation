@@ -1,0 +1,249 @@
+{
+  "method": "paired reference-class-stratified image-level nonparametric percentile bootstrap; common indices; replacement; fixed class counts",
+  "seed": 20261127,
+  "rng": "NumPy default_rng PCG64",
+  "numpy": "2.3.5",
+  "replicates": 10000,
+  "cohort_n": 1227,
+  "class_counts": [
+    356,
+    334,
+    185,
+    352
+  ],
+  "class_order": [
+    "glioma",
+    "meningioma",
+    "notumor",
+    "pituitary"
+  ],
+  "sources": {
+    "CNN": {
+      "archive": "task_T_V4_FINAL_INTERNAL_TEST(1).zip",
+      "archive_sha256": "9bb4887612e6adfad91cfa9f890db1a6eac338cb2f66602293d1c8e21f4ae27c",
+      "manifest_entries_verified": 22,
+      "prediction_sha256": "07a0d77ce231a571eab99f856c4be0f0a0d783da8a745f7c5e7aafba1b2a913c",
+      "model_verification_record": {
+        "model_source_id": "N-D-SGD-LR0020",
+        "source_type": "direct .keras",
+        "source_model_path": "/kaggle/input/datasets/ardawansalih/sgd-20-ttttt/task_N_D_N-D-SGD-LR0020/best_N-D-SGD-LR0020.keras",
+        "model_sha256": "83da4c97def17b448253e90a0fc2609308433eca3b0d13eef308a2242d0b8e4f",
+        "weights_h5_sha256": "39fef85e748756f3c25a9b569912a45f327ba6a288558ff1f929e24a4ab5a543",
+        "verification": "PASS"
+      },
+      "config": {
+        "task": "T",
+        "protocol_id": "TASK-T-V4-ONE-TIME-INTERNAL-TEST-V1",
+        "experiment_id": "TASK-T-V4-FINAL",
+        "dataset_version": "V4",
+        "purpose": "one-time final internal test evaluation",
+        "model_source": "N-D-SGD-LR0020",
+        "seed": 42,
+        "retraining": false,
+        "fine_tuning": false,
+        "hyperparameter_tuning": false,
+        "threshold_tuning": false,
+        "test_time_augmentation": false,
+        "inference_preprocessing": "64x64 RGB bilinear + 1/255",
+        "classification_rule": "softmax argmax",
+        "test_images": 1227,
+        "test_fingerprint": "43b73eeb087ad4aaad0beac803b795bda0f6617ebeca1587760da7d15d5b37eb"
+      },
+      "confusion": [
+        [
+          334,
+          16,
+          5,
+          1
+        ],
+        [
+          11,
+          316,
+          2,
+          5
+        ],
+        [
+          4,
+          2,
+          179,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          349
+        ]
+      ]
+    },
+    "R50": {
+      "archive": "R50_T_V4_FINAL_INTERNAL_TEST(2).zip",
+      "archive_sha256": "3a01c7f52306d55eec96fc4c28e97709a362bf6548bf42e5c37459f49c825031",
+      "manifest_entries_verified": 22,
+      "prediction_sha256": "df2a39de75141b48ec093c8621d780b69fbd4d4374b362399982db5be0c3088e",
+      "model_verification_record": {
+        "expected_model_sha256": "9b6b0d0b38b65b8c9b667dc2ec9632f5ac1be55e2193ee9374315df57fcd309c",
+        "observed_model_sha256": "9b6b0d0b38b65b8c9b667dc2ec9632f5ac1be55e2193ee9374315df57fcd309c",
+        "sha_match": true,
+        "source_zip": null,
+        "expected_parameters": 24145668,
+        "observed_parameters": 24145668,
+        "verification": "PASS"
+      },
+      "config": {
+        "protocol_id": "RESNET50-T-V4-ONE-TIME-INTERNAL-TEST-V1",
+        "model_id": "R50-FT-LR00010",
+        "source": "ORIGINAL DEVELOPMENT CHECKPOINT",
+        "seed": 42,
+        "input_size": [
+          64,
+          64,
+          3
+        ],
+        "preprocessing": "keras.applications.resnet50.preprocess_input",
+        "batch_size": 8,
+        "inference_only": true,
+        "training": false,
+        "fine_tuning": false,
+        "tta": false,
+        "threshold_tuning": false,
+        "prediction_passes": 1
+      },
+      "confusion": [
+        [
+          318,
+          29,
+          7,
+          2
+        ],
+        [
+          16,
+          305,
+          5,
+          8
+        ],
+        [
+          3,
+          2,
+          180,
+          0
+        ],
+        [
+          1,
+          6,
+          2,
+          343
+        ]
+      ]
+    },
+    "DN121": {
+      "archive": "DN121_T_V4_FINAL_INTERNAL_TEST(2).zip",
+      "archive_sha256": "2f203588146e4c56f28b5c5486ef1d0df25d28d3609e3b5b72bed6ad49f6d0df",
+      "manifest_entries_verified": 22,
+      "prediction_sha256": "ecbd8eb7057267da770102bb4069760342d8f04c3bcb68b131e934b22c47d3a8",
+      "model_verification_record": {
+        "expected_model_sha256": "89846375c935ada3f188dc5b2da123396e75a4e93d7099b99c868e69bc7953f0",
+        "observed_model_sha256": "89846375c935ada3f188dc5b2da123396e75a4e93d7099b99c868e69bc7953f0",
+        "model_sha_match": true,
+        "expected_weights_payload_sha256": "91fcfadbb9e5587b5d142d9e462e487894738bb57051e6fe9fe2dd41dba3b5c4",
+        "observed_weights_payload_sha256": "91fcfadbb9e5587b5d142d9e462e487894738bb57051e6fe9fe2dd41dba3b5c4",
+        "weights_payload_sha_match": true,
+        "source_zip": null,
+        "expected_parameters": 7333316,
+        "observed_parameters": 7333316,
+        "verification": "PASS"
+      },
+      "config": {
+        "protocol_id": "DENSENET121-T-V4-ONE-TIME-INTERNAL-TEST-V1",
+        "model_id": "DN121-FT-LR00001",
+        "source": "ORIGINAL DEVELOPMENT CHECKPOINT",
+        "seed": 42,
+        "input_size": [
+          64,
+          64,
+          3
+        ],
+        "preprocessing": "keras.applications.densenet.preprocess_input",
+        "batch_size": 8,
+        "inference_only": true,
+        "training": false,
+        "fine_tuning": false,
+        "tta": false,
+        "threshold_tuning": false,
+        "prediction_passes": 1
+      },
+      "confusion": [
+        [
+          310,
+          31,
+          8,
+          7
+        ],
+        [
+          14,
+          296,
+          10,
+          14
+        ],
+        [
+          0,
+          3,
+          179,
+          3
+        ],
+        [
+          2,
+          2,
+          1,
+          347
+        ]
+      ]
+    }
+  },
+  "aligned_filenames_sha256": "79040cb0aea72a513ceb2293e7939472ba493308aa95c407022d39e018b113b0",
+  "historical_bundle_sha256": "0454c8a0c1d0617a9b325366a36677f49e8a09850b707ba5e8f193c316d60c6d",
+  "results": [
+    {
+      "comparison": "CNN - R50",
+      "observed_difference": 0.024994461915284316,
+      "historical_bootstrap_mean": 0.025158888743189334,
+      "historical_lower": 0.01110619421979852,
+      "historical_upper": 0.039470754621851734,
+      "new_bootstrap_mean": 0.025015335746051966,
+      "new_lower": 0.01088395161154929,
+      "new_upper": 0.03942988189540064,
+      "a_only": 57,
+      "b_only": 25,
+      "archived_mcnemar_p": 0.0005347214913281793,
+      "recomputed_exact_mcnemar_p": 0.0005347214913281793
+    },
+    {
+      "comparison": "CNN - DN121",
+      "observed_difference": 0.037273486832212654,
+      "historical_bootstrap_mean": 0.03747933784559715,
+      "historical_lower": 0.022084946474308104,
+      "historical_upper": 0.05266516643704856,
+      "new_bootstrap_mean": 0.03733725216145802,
+      "new_lower": 0.0214946793729426,
+      "new_upper": 0.05304485655303781,
+      "a_only": 70,
+      "b_only": 24,
+      "archived_mcnemar_p": 2.2027598315502487e-06,
+      "recomputed_exact_mcnemar_p": 2.2027598315502487e-06
+    },
+    {
+      "comparison": "R50 - DN121",
+      "observed_difference": 0.012279024916928338,
+      "historical_bootstrap_mean": 0.01232044910240781,
+      "historical_lower": -0.004131909090820082,
+      "historical_upper": 0.02827092953142974,
+      "new_bootstrap_mean": 0.01232191641540605,
+      "new_lower": -0.003622786824220514,
+      "new_upper": 0.02820612483071912,
+      "a_only": 58,
+      "b_only": 44,
+      "archived_mcnemar_p": 0.1977898630680834,
+      "recomputed_exact_mcnemar_p": 0.1977898630680834
+    }
+  ]
+}
