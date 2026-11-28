@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local settings
+.env
+.vscode/
+.idea/
+
+# Model weights
+*.h5
+*.keras
+*.ckpt
+*.pth
+
+# Large archives
+*.zip
+
+# Local datasets
+/datasets/
+/data/
+
+# Operating system
+.DS_Store
+Thumbs.db
