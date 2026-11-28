@@ -1,0 +1,30 @@
+{
+  "version": "V3",
+  "source_version": "V2",
+  "purpose": "near-identical cross-partition leakage correction",
+  "strict_pair_definition": {
+    "phash_distance": 0,
+    "embedding_cosine_min": 0.995,
+    "ssim_min": 0.995
+  },
+  "strict_pair_count": 159,
+  "strict_group_count": 102,
+  "strict_unique_images": 252,
+  "removed_images": 150,
+  "retained_images": 6728,
+  "retention_policy": "test > validation > train; lexicographic path within selected split",
+  "v3_split_counts": {
+    "train": 4272,
+    "test": 1372,
+    "validation": 1084
+  },
+  "v3_filename_fingerprints": {
+    "train": "f6b0be02dca111ac368c2e673eb5fe75c5c4bb489be81cf35981406de2eb75af",
+    "validation": "9dcb753f28ba768368d398b1d547b99e52f5ac4474064201a61e2035928ce2cb",
+    "test": "a412b60ea8ae40bd42fd14ab4fe3885dad08b8c12963f9eb8c08b01a2f0a190b"
+  },
+  "exact_cross_split_duplicate_groups_after_build": 0,
+  "study_model_loaded": false,
+  "test_performance_evaluated": false,
+  "v2_modified": false
+}

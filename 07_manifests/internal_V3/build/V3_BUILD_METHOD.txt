@@ -1,0 +1,34 @@
+V3 LEAKAGE-AUDITED DATASET BUILD
+
+Source: V2 frozen 6,878-image dataset.
+
+Actionable near-identical definition:
+  pHash distance = 0
+  structural-embedding cosine >= 0.995
+  SSIM >= 0.995
+
+Detected:
+  159 cross-split near-identical pairs
+  102 connected groups
+  252 unique images
+
+Correction:
+  One canonical representative retained per group.
+  Priority: test > validation > train.
+  Lexicographically smallest path used within the retained split.
+
+Removed:
+  150 redundant / cross-partition near-identical copies.
+
+V3:
+  Train       4272
+  Validation  1084
+  Test        1372
+  Total       6728
+
+No CNN was loaded.
+No test classification performance was evaluated.
+V2 was not modified.
+
+NEXT:
+Run the full leakage/provenance audit again on V3 before any seed experiment.

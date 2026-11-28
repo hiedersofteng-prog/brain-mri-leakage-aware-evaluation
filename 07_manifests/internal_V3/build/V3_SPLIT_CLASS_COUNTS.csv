@@ -1,0 +1,13 @@
+split,class,count
+test,glioma,356
+test,meningioma,336
+test,notumor,328
+test,pituitary,352
+train,glioma,1138
+train,meningioma,1076
+train,notumor,933
+train,pituitary,1125
+validation,glioma,285
+validation,meningioma,269
+validation,notumor,249
+validation,pituitary,281
