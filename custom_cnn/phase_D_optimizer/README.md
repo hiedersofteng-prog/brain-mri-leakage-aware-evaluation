@@ -1,1 +1,0 @@
-# Optimizer and Learning Rate
