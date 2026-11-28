@@ -1,0 +1,5 @@
+class,test,train,validation
+glioma,356,1138,285
+meningioma,337,1077,270
+notumor,331,1061,265
+pituitary,352,1125,281

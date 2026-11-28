@@ -1,0 +1,38 @@
+
+Brain Tumor MRI Dataset - Deduplicated Final Version
+
+Original images: 7200
+Unique pixel-content images: 6878
+Removed redundant copies: 322
+
+Random seed: 42
+
+Final split:
+
+Train:
+4401
+63.99%
+
+Validation:
+1101
+16.01%
+
+Test:
+1376
+20.01%
+
+Target split:
+64% train
+16% validation
+20% test
+
+Duplicate detection:
+SHA-256 hash of decoded RGB pixel content.
+
+Cross-split duplicate hashes:
+Train-Validation: 0
+Train-Test: 0
+Validation-Test: 0
+
+Conflicting-label duplicate groups:
+0
