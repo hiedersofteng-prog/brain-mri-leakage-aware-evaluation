@@ -1,0 +1,19 @@
+{
+  "unique_removed": 150,
+  "removed_remaining": 0,
+  "missing_retained_representatives": 0,
+  "group_ledger_match": true,
+  "manifest_unique_paths": 6728,
+  "reaudit_unique_paths": 6728,
+  "manifest_path_match": true,
+  "manifest_field_mismatches": 0,
+  "removed_by_split": {
+    "test": 4,
+    "validation": 17,
+    "train": 129
+  },
+  "removed_by_reason": {
+    "STRICT_NEAR_IDENTICAL_CROSS_SPLIT_GROUP": 150
+  },
+  "historical_overlap_representatives": 65
+}
