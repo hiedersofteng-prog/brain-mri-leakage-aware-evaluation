@@ -1,0 +1,758 @@
+{
+  "protocol": "RESNET50-V4-FAIR-DEVELOPMENT-V1",
+  "candidates": [
+    {
+      "id": "R50-FROZEN",
+      "outer_zip_sha256": "a197c066533e9a3a4a4158d19cbed2bcaf420211e771d7b6537fa56e69050174",
+      "outer_zip_mb": 89.74175262451172,
+      "file_count": 23,
+      "manifest_entries": 22,
+      "manifest_ok": true,
+      "protocol": "RESNET50-V4-FAIR-DEVELOPMENT-V1",
+      "test_used": false,
+      "test_generator_created": false,
+      "split_fingerprints_match": true,
+      "counts": [
+        4230,
+        1015,
+        1227
+      ],
+      "seed": 42,
+      "batch": 8,
+      "input_size": [
+        64,
+        64,
+        3
+      ],
+      "weights": "ImageNet",
+      "preprocessing": "keras.applications.resnet50.preprocess_input",
+      "augmentation": {
+        "rotation_range": 5,
+        "zoom_range": 0.05,
+        "brightness_range": [
+          0.9,
+          1.1
+        ],
+        "horizontal_flip": true
+      },
+      "mode": "frozen",
+      "fine_tune_lr": null,
+      "fine_tuned_scope": "none",
+      "backbone_trainable_layer_count_including_input": 1,
+      "bn_trainable_count": 0,
+      "improper_trainable_layers": [],
+      "validation_accuracy": 0.8532019704433498,
+      "macro_f1": 0.8572627270654543,
+      "weighted_f1": 0.8525576243231787,
+      "errors": 149,
+      "min_val_loss": 0.5224409103393555,
+      "checkpoint_epoch": 25,
+      "epochs_ran": 25,
+      "max_val_accuracy": 0.8581280708312988,
+      "max_val_accuracy_epoch": 23,
+      "train_acc_at_best": 0.868794322013855,
+      "val_acc_at_best": 0.8532019853591919,
+      "acc_gap_at_best": 0.015592336654663086,
+      "train_loss_at_best": 0.4645679891109466,
+      "val_loss_at_best": 0.5224409103393555,
+      "loss_gap_at_best": 0.05787292122840887,
+      "lr_at_best": 0.0002500000118743,
+      "final_lr": 0.0002500000118743,
+      "lr_reductions": 2,
+      "total_params": 24145668,
+      "trainable_params": 557956,
+      "gflops": 0.630653952,
+      "warmup_seconds": 878.1473512649536,
+      "candidate_training_seconds": 878.1473512649536,
+      "effective_total_seconds": 878.1473512649536,
+      "pred_ms": 10.919936654602953,
+      "nll": 0.4095385670661926,
+      "brier": 0.21028535305954144,
+      "ece10": 0.027740334143192345,
+      "mean_confidence": 0.8808963894844055,
+      "prob_recalc_max_abs_diff": 3.583749855901042e-08,
+      "metrics_exact_match": true,
+      "class_metrics_match": true,
+      "confusion_match": true,
+      "checkpoint_match": true,
+      "model_sha_match": true,
+      "model_sha256": "01995e673ae338e389057e7d7b12385209ae0e2ea294ceeb7ce1e83ea8afc185",
+      "weights_h5_sha256": "98f8f161edba7ac25207e5958aa18dc53773c56578e959efb63d3e455ca3ee3d",
+      "tensorflow": "2.20.0",
+      "gpu_count": 2,
+      "deterministic": true,
+      "class_metrics": {
+        "glioma": {
+          "precision": 0.8693877551020408,
+          "recall": 0.7473684210526316,
+          "f1": 0.8037735849056604,
+          "support": 285
+        },
+        "meningioma": {
+          "precision": 0.7491408934707904,
+          "recall": 0.8134328358208955,
+          "f1": 0.7799642218246869,
+          "support": 268
+        },
+        "notumor": {
+          "precision": 0.8737373737373737,
+          "recall": 0.9558011049723756,
+          "f1": 0.9129287598944592,
+          "support": 181
+        },
+        "pituitary": {
+          "precision": 0.9323843416370108,
+          "recall": 0.9323843416370108,
+          "f1": 0.9323843416370108,
+          "support": 281
+        }
+      },
+      "confusion_matrix": [
+        [
+          213,
+          60,
+          9,
+          3
+        ],
+        [
+          26,
+          218,
+          10,
+          14
+        ],
+        [
+          2,
+          4,
+          173,
+          2
+        ],
+        [
+          4,
+          9,
+          6,
+          262
+        ]
+      ]
+    },
+    {
+      "id": "R50-FT-LR00001",
+      "outer_zip_sha256": "8af97e74e2f88f9298e57140efdc852955345eaf12ceb4c380939d6962894f16",
+      "outer_zip_mb": 196.458251953125,
+      "file_count": 23,
+      "manifest_entries": 22,
+      "manifest_ok": true,
+      "protocol": "RESNET50-V4-FAIR-DEVELOPMENT-V1",
+      "test_used": false,
+      "test_generator_created": false,
+      "split_fingerprints_match": true,
+      "counts": [
+        4230,
+        1015,
+        1227
+      ],
+      "seed": 42,
+      "batch": 8,
+      "input_size": [
+        64,
+        64,
+        3
+      ],
+      "weights": "ImageNet",
+      "preprocessing": "keras.applications.resnet50.preprocess_input",
+      "augmentation": {
+        "rotation_range": 5,
+        "zoom_range": 0.05,
+        "brightness_range": [
+          0.9,
+          1.1
+        ],
+        "horizontal_flip": true
+      },
+      "mode": "fine_tune",
+      "fine_tune_lr": 1e-05,
+      "fine_tuned_scope": "conv5_* excluding BatchNormalization",
+      "backbone_trainable_layer_count_including_input": 23,
+      "bn_trainable_count": 0,
+      "improper_trainable_layers": [],
+      "validation_accuracy": 0.90935960591133,
+      "macro_f1": 0.9123282114156931,
+      "weighted_f1": 0.9093868055671834,
+      "errors": 92,
+      "min_val_loss": 0.36240431666374207,
+      "checkpoint_epoch": 5,
+      "epochs_ran": 20,
+      "max_val_accuracy": 0.9270936250686646,
+      "max_val_accuracy_epoch": 19,
+      "train_acc_at_best": 0.9172576665878296,
+      "val_acc_at_best": 0.9093596339225768,
+      "acc_gap_at_best": 0.007898032665252797,
+      "train_loss_at_best": 0.3545368611812591,
+      "val_loss_at_best": 0.362404316663742,
+      "loss_gap_at_best": 0.00786745548248291,
+      "lr_at_best": 9.999999747378752e-06,
+      "final_lr": 2.499999936844688e-06,
+      "lr_reductions": 2,
+      "total_params": 24145668,
+      "trainable_params": 15511428,
+      "gflops": 0.630653952,
+      "warmup_seconds": 878.1473512649536,
+      "candidate_training_seconds": 777.6419696807861,
+      "effective_total_seconds": 1655.7893209457397,
+      "pred_ms": 10.444895504730676,
+      "nll": 0.2552250027656555,
+      "brier": 0.134133442235295,
+      "ece10": 0.01659728429587607,
+      "mean_confidence": 0.9171355366706848,
+      "prob_recalc_max_abs_diff": 1.7907419991303186e-08,
+      "metrics_exact_match": true,
+      "class_metrics_match": true,
+      "confusion_match": true,
+      "checkpoint_match": true,
+      "model_sha_match": true,
+      "model_sha256": "4567d64d1ddadf7954470e519d7f76446b5a89e3bc964013f2e172ae4474a94c",
+      "weights_h5_sha256": "bd24afbed16194d7f011cd531f4db6d077fec63e4e67608143509bd3e4283f38",
+      "tensorflow": "2.20.0",
+      "gpu_count": 2,
+      "deterministic": true,
+      "class_metrics": {
+        "glioma": {
+          "precision": 0.9166666666666666,
+          "recall": 0.8491228070175438,
+          "f1": 0.8816029143897997,
+          "support": 285
+        },
+        "meningioma": {
+          "precision": 0.8350877192982457,
+          "recall": 0.8880597014925373,
+          "f1": 0.8607594936708861,
+          "support": 268
+        },
+        "notumor": {
+          "precision": 0.945054945054945,
+          "recall": 0.9502762430939228,
+          "f1": 0.9476584022038568,
+          "support": 181
+        },
+        "pituitary": {
+          "precision": 0.954225352112676,
+          "recall": 0.9644128113879004,
+          "f1": 0.95929203539823,
+          "support": 281
+        }
+      },
+      "confusion_matrix": [
+        [
+          242,
+          35,
+          4,
+          4
+        ],
+        [
+          20,
+          238,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          172,
+          3
+        ],
+        [
+          1,
+          7,
+          2,
+          271
+        ]
+      ]
+    },
+    {
+      "id": "R50-FT-LR00003",
+      "outer_zip_sha256": "83207656c086c394e3da4ac547e488ba9e043a3dfa2426b5f45e3b0de508b713",
+      "outer_zip_mb": 197.4745330810547,
+      "file_count": 23,
+      "manifest_entries": 22,
+      "manifest_ok": true,
+      "protocol": "RESNET50-V4-FAIR-DEVELOPMENT-V1",
+      "test_used": false,
+      "test_generator_created": false,
+      "split_fingerprints_match": true,
+      "counts": [
+        4230,
+        1015,
+        1227
+      ],
+      "seed": 42,
+      "batch": 8,
+      "input_size": [
+        64,
+        64,
+        3
+      ],
+      "weights": "ImageNet",
+      "preprocessing": "keras.applications.resnet50.preprocess_input",
+      "augmentation": {
+        "rotation_range": 5,
+        "zoom_range": 0.05,
+        "brightness_range": [
+          0.9,
+          1.1
+        ],
+        "horizontal_flip": true
+      },
+      "mode": "fine_tune",
+      "fine_tune_lr": 3e-05,
+      "fine_tuned_scope": "conv5_* excluding BatchNormalization",
+      "backbone_trainable_layer_count_including_input": 23,
+      "bn_trainable_count": 0,
+      "improper_trainable_layers": [],
+      "validation_accuracy": 0.9103448275862069,
+      "macro_f1": 0.9137858688283149,
+      "weighted_f1": 0.9108483695771893,
+      "errors": 91,
+      "min_val_loss": 0.3582597076892853,
+      "checkpoint_epoch": 8,
+      "epochs_ran": 23,
+      "max_val_accuracy": 0.935960590839386,
+      "max_val_accuracy_epoch": 23,
+      "train_acc_at_best": 0.9319148659706116,
+      "val_acc_at_best": 0.9103448390960692,
+      "acc_gap_at_best": 0.021570026874542347,
+      "train_loss_at_best": 0.2927808463573456,
+      "val_loss_at_best": 0.3582597076892853,
+      "loss_gap_at_best": 0.0654788613319397,
+      "lr_at_best": 2.999999924213625e-05,
+      "final_lr": 7.499999810534064e-06,
+      "lr_reductions": 2,
+      "total_params": 24145668,
+      "trainable_params": 15511428,
+      "gflops": 0.630653952,
+      "warmup_seconds": 878.1473512649536,
+      "candidate_training_seconds": 894.6351053714752,
+      "effective_total_seconds": 1772.7824566364288,
+      "pred_ms": 10.641615261585255,
+      "nll": 0.2608916759490967,
+      "brier": 0.13194202923416481,
+      "ece10": 0.029448796933507725,
+      "mean_confidence": 0.9279361963272095,
+      "prob_recalc_max_abs_diff": 5.099618989243271e-08,
+      "metrics_exact_match": true,
+      "class_metrics_match": true,
+      "confusion_match": true,
+      "checkpoint_match": true,
+      "model_sha_match": true,
+      "model_sha256": "41135ba6935f8106fd41bc6af08d03381720fe21262f47e91d9b3d4f218af9e8",
+      "weights_h5_sha256": "65b6e1837e307734d18c4eb783ea3b6bfd535b5e816cad08418186a91261e204",
+      "tensorflow": "2.20.0",
+      "gpu_count": 2,
+      "deterministic": true,
+      "class_metrics": {
+        "glioma": {
+          "precision": 0.9176029962546816,
+          "recall": 0.8596491228070176,
+          "f1": 0.8876811594202898,
+          "support": 285
+        },
+        "meningioma": {
+          "precision": 0.831081081081081,
+          "recall": 0.917910447761194,
+          "f1": 0.8723404255319149,
+          "support": 268
+        },
+        "notumor": {
+          "precision": 0.9402173913043478,
+          "recall": 0.9558011049723756,
+          "f1": 0.947945205479452,
+          "support": 181
+        },
+        "pituitary": {
+          "precision": 0.9701492537313432,
+          "recall": 0.9252669039145908,
+          "f1": 0.9471766848816028,
+          "support": 281
+        }
+      },
+      "confusion_matrix": [
+        [
+          245,
+          35,
+          3,
+          2
+        ],
+        [
+          12,
+          246,
+          6,
+          4
+        ],
+        [
+          3,
+          3,
+          173,
+          2
+        ],
+        [
+          7,
+          12,
+          2,
+          260
+        ]
+      ]
+    },
+    {
+      "id": "R50-FT-LR00010",
+      "outer_zip_sha256": "28d7f7efd1682a5b648969522620633aca9801e04f2946f9942a30c7b813698d",
+      "outer_zip_mb": 189.52044486999512,
+      "file_count": 23,
+      "manifest_entries": 22,
+      "manifest_ok": true,
+      "protocol": "RESNET50-V4-FAIR-DEVELOPMENT-V1",
+      "test_used": false,
+      "test_generator_created": false,
+      "split_fingerprints_match": true,
+      "counts": [
+        4230,
+        1015,
+        1227
+      ],
+      "seed": 42,
+      "batch": 8,
+      "input_size": [
+        64,
+        64,
+        3
+      ],
+      "weights": "ImageNet",
+      "preprocessing": "keras.applications.resnet50.preprocess_input",
+      "augmentation": {
+        "rotation_range": 5,
+        "zoom_range": 0.05,
+        "brightness_range": [
+          0.9,
+          1.1
+        ],
+        "horizontal_flip": true
+      },
+      "mode": "fine_tune",
+      "fine_tune_lr": 0.0001,
+      "fine_tuned_scope": "conv5_* excluding BatchNormalization",
+      "backbone_trainable_layer_count_including_input": 23,
+      "bn_trainable_count": 0,
+      "improper_trainable_layers": [],
+      "validation_accuracy": 0.9339901477832512,
+      "macro_f1": 0.9351918277384483,
+      "weighted_f1": 0.9339874660350395,
+      "errors": 67,
+      "min_val_loss": 0.29113951325416565,
+      "checkpoint_epoch": 14,
+      "epochs_ran": 29,
+      "max_val_accuracy": 0.938916265964508,
+      "max_val_accuracy_epoch": 29,
+      "train_acc_at_best": 0.9695035219192504,
+      "val_acc_at_best": 0.9339901208877563,
+      "acc_gap_at_best": 0.03551340103149403,
+      "train_loss_at_best": 0.1490237563848495,
+      "val_loss_at_best": 0.2911395132541656,
+      "loss_gap_at_best": 0.1421157568693161,
+      "lr_at_best": 4.999999873689376e-05,
+      "final_lr": 1.249999968422344e-05,
+      "lr_reductions": 3,
+      "total_params": 24145668,
+      "trainable_params": 15511428,
+      "gflops": 0.630653952,
+      "warmup_seconds": 878.1473512649536,
+      "candidate_training_seconds": 1134.4522058963776,
+      "effective_total_seconds": 2012.5995571613312,
+      "pred_ms": 11.235994893341816,
+      "nll": 0.22975416481494904,
+      "brier": 0.10675932114842643,
+      "ece10": 0.03422538071430373,
+      "mean_confidence": 0.9638966917991638,
+      "prob_recalc_max_abs_diff": 6.054925127257915e-08,
+      "metrics_exact_match": true,
+      "class_metrics_match": true,
+      "confusion_match": true,
+      "checkpoint_match": true,
+      "model_sha_match": true,
+      "model_sha256": "9b6b0d0b38b65b8c9b667dc2ec9632f5ac1be55e2193ee9374315df57fcd309c",
+      "weights_h5_sha256": "ea9fa0232450d221603a7384b8dddfbae1cd8ae881917f074acae0c11f683d41",
+      "tensorflow": "2.20.0",
+      "gpu_count": 2,
+      "deterministic": true,
+      "class_metrics": {
+        "glioma": {
+          "precision": 0.9187279151943464,
+          "recall": 0.912280701754386,
+          "f1": 0.9154929577464788,
+          "support": 285
+        },
+        "meningioma": {
+          "precision": 0.9033457249070632,
+          "recall": 0.9067164179104478,
+          "f1": 0.905027932960894,
+          "support": 268
+        },
+        "notumor": {
+          "precision": 0.9453551912568308,
+          "recall": 0.9558011049723756,
+          "f1": 0.9505494505494504,
+          "support": 181
+        },
+        "pituitary": {
+          "precision": 0.9714285714285714,
+          "recall": 0.9679715302491104,
+          "f1": 0.9696969696969696,
+          "support": 281
+        }
+      },
+      "confusion_matrix": [
+        [
+          260,
+          18,
+          5,
+          2
+        ],
+        [
+          17,
+          243,
+          4,
+          4
+        ],
+        [
+          4,
+          2,
+          173,
+          2
+        ],
+        [
+          2,
+          6,
+          1,
+          272
+        ]
+      ]
+    }
+  ],
+  "paired_stats": {
+    "cochran_q": 88.83299389002036,
+    "df": 3,
+    "p": 3.9011852517388954e-19,
+    "holm_sig_pairs": 5,
+    "pairs": [
+      {
+        "a": "R50-FROZEN",
+        "b": "R50-FT-LR00001",
+        "a_correct_b_wrong": 20,
+        "a_wrong_b_correct": 77,
+        "mcnemar_p": 4.590760083258195e-09,
+        "prediction_agreement": 0.9014778325123153,
+        "holm_p": 1.836304033303278e-08,
+        "holm_sig": true
+      },
+      {
+        "a": "R50-FROZEN",
+        "b": "R50-FT-LR00003",
+        "a_correct_b_wrong": 19,
+        "a_wrong_b_correct": 77,
+        "mcnemar_p": 1.8621521769948975e-09,
+        "prediction_agreement": 0.8995073891625616,
+        "holm_p": 9.310760884974487e-09,
+        "holm_sig": true
+      },
+      {
+        "a": "R50-FROZEN",
+        "b": "R50-FT-LR00010",
+        "a_correct_b_wrong": 16,
+        "a_wrong_b_correct": 98,
+        "mcnemar_p": 1.477416366478583e-15,
+        "prediction_agreement": 0.8798029556650246,
+        "holm_p": 8.864498198871497e-15,
+        "holm_sig": true
+      },
+      {
+        "a": "R50-FT-LR00001",
+        "b": "R50-FT-LR00003",
+        "a_correct_b_wrong": 28,
+        "a_wrong_b_correct": 29,
+        "mcnemar_p": 1.0,
+        "prediction_agreement": 0.9399014778325123,
+        "holm_p": 1.0,
+        "holm_sig": false
+      },
+      {
+        "a": "R50-FT-LR00001",
+        "b": "R50-FT-LR00010",
+        "a_correct_b_wrong": 24,
+        "a_wrong_b_correct": 49,
+        "mcnemar_p": 0.004626293921895512,
+        "prediction_agreement": 0.9251231527093596,
+        "holm_p": 0.009252587843791025,
+        "holm_sig": true
+      },
+      {
+        "a": "R50-FT-LR00003",
+        "b": "R50-FT-LR00010",
+        "a_correct_b_wrong": 15,
+        "a_wrong_b_correct": 39,
+        "mcnemar_p": 0.0014962588853935084,
+        "prediction_agreement": 0.9408866995073891,
+        "holm_p": 0.004488776656180525,
+        "holm_sig": true
+      }
+    ]
+  },
+  "winner": "R50-FT-LR00010",
+  "winner_bootstrap_vs_resnet": {
+    "R50-FROZEN": {
+      "mean_delta": 0.07816408067060128,
+      "ci95": [
+        0.05916267581913706,
+        0.09729124808207058
+      ],
+      "B": 5000
+    },
+    "R50-FT-LR00001": {
+      "mean_delta": 0.02288560020934399,
+      "ci95": [
+        0.007228800253416737,
+        0.03956660303762673
+      ],
+      "B": 5000
+    },
+    "R50-FT-LR00003": {
+      "mean_delta": 0.02146896289935675,
+      "ci95": [
+        0.007811099830362866,
+        0.03512212963991709
+      ],
+      "B": 5000
+    }
+  },
+  "custom_cnn_comparison": {
+    "custom_cnn_id": "N-D-SGD-LR0020",
+    "custom_validation": {
+      "accuracy": 0.9684729064039409,
+      "macro_f1": 0.9687697243060915,
+      "weighted_f1": 0.9683816648059321,
+      "errors": 32,
+      "params": 691940,
+      "gflops": 0.041878528,
+      "pred_ms": 4.735432469786094,
+      "training_seconds": 3685.597723007202,
+      "nll": 0.16044109313485425,
+      "brier": 0.052716151504669045,
+      "ece10": 0.02238945854230108,
+      "class_metrics": {
+        "glioma": {
+          "precision": 0.9618055555555556,
+          "recall": 0.9719298245614036,
+          "f1": 0.9668411867364748,
+          "support": 285
+        },
+        "meningioma": {
+          "precision": 0.9616858237547892,
+          "recall": 0.9365671641791044,
+          "f1": 0.9489603024574668,
+          "support": 268
+        },
+        "notumor": {
+          "precision": 0.9725274725274724,
+          "recall": 0.9779005524861878,
+          "f1": 0.975206611570248,
+          "support": 181
+        },
+        "pituitary": {
+          "precision": 0.9788732394366196,
+          "recall": 0.98932384341637,
+          "f1": 0.984070796460177,
+          "support": 281
+        }
+      }
+    },
+    "resnet_winner_validation": {
+      "accuracy": 0.9339901477832512,
+      "macro_f1": 0.9351918277384483,
+      "weighted_f1": 0.9339874660350395,
+      "errors": 67,
+      "params": 24145668,
+      "trainable_params": 15511428,
+      "gflops": 0.630653952,
+      "pred_ms": 11.235994893341816,
+      "effective_training_seconds": 2012.5995571613312,
+      "nll": 0.22975416481494904,
+      "brier": 0.10675932114842643,
+      "ece10": 0.03422538071430373,
+      "class_metrics": {
+        "glioma": {
+          "precision": 0.9187279151943464,
+          "recall": 0.912280701754386,
+          "f1": 0.9154929577464788,
+          "support": 285
+        },
+        "meningioma": {
+          "precision": 0.9033457249070632,
+          "recall": 0.9067164179104478,
+          "f1": 0.905027932960894,
+          "support": 268
+        },
+        "notumor": {
+          "precision": 0.9453551912568308,
+          "recall": 0.9558011049723756,
+          "f1": 0.9505494505494504,
+          "support": 181
+        },
+        "pituitary": {
+          "precision": 0.9714285714285714,
+          "recall": 0.9679715302491104,
+          "f1": 0.9696969696969696,
+          "support": 281
+        }
+      }
+    },
+    "delta_resnet_minus_cnn": {
+      "accuracy": -0.034482758620689724,
+      "macro_f1": -0.033577896567643206,
+      "weighted_f1": -0.03439419877089267,
+      "errors": 35,
+      "nll": 0.06931307168009479,
+      "brier": 0.05404316964375738,
+      "ece10": 0.011835922172002647
+    },
+    "paired_mcnemar": {
+      "resnet_correct_cnn_wrong": 8,
+      "resnet_wrong_cnn_correct": 43,
+      "p": 6.867117736675254e-07,
+      "prediction_agreement": 0.9438423645320198
+    },
+    "bootstrap_macro_f1_delta_resnet_minus_cnn": {
+      "mean_delta": -0.03358747406210603,
+      "ci95": [
+        -0.04679273584806545,
+        -0.020737410429869957
+      ],
+      "B": 5000
+    },
+    "resource_ratios_resnet_over_cnn": {
+      "params": 34.89560944590571,
+      "gflops": 15.059124141135046,
+      "pred_ms": 2.3727494722038265,
+      "effective_training_time": 0.5460714132195589
+    }
+  },
+  "custom_cnn_final_test_context": {
+    "accuracy": 0.9600651996740016,
+    "macro_f1": 0.9604222359508653,
+    "weighted_f1": 0.9600096644762386,
+    "errors": 49,
+    "note": "Context only. Do not compare directly with ResNet validation; ResNet test remains unopened."
+  },
+  "ranking": [
+    "R50-FT-LR00010",
+    "R50-FT-LR00003",
+    "R50-FT-LR00001",
+    "R50-FROZEN"
+  ],
+  "winner_margin_macro_f1_vs_runner": 0.021405958910133416,
+  "winner_margin_accuracy_vs_runner": 0.02364532019704424
+}
