@@ -1,0 +1,693 @@
+{
+  "protocol": "DENSENET121-V4-FAIR-DEVELOPMENT-V1.1",
+  "ranking": [
+    "DN121-FT-LR00001",
+    "DN121-FT-LR00010",
+    "DN121-FT-LR00003",
+    "DN121-FROZEN"
+  ],
+  "winner": "DN121-FT-LR00001",
+  "runner": "DN121-FT-LR00010",
+  "winner_margin_macro_f1": 0.0039673306970726685,
+  "winner_margin_accuracy": 0.003940886699507429,
+  "candidate_results": [
+    {
+      "id": "DN121-FROZEN",
+      "mode": "frozen",
+      "fine_tune_lr": null,
+      "accuracy": 0.8374384236453202,
+      "macro_f1": 0.8413777143116188,
+      "weighted_f1": 0.8344135945316379,
+      "errors": 165,
+      "min_val_loss": 0.5508543252944946,
+      "checkpoint_epoch": 24,
+      "epochs_ran": 25,
+      "params": 7333316,
+      "trainable_params": 295812,
+      "gflops": 0.463143936,
+      "warmup_seconds": 1031.726634979248,
+      "candidate_seconds": 1031.726634979248,
+      "effective_seconds": 1031.726634979248,
+      "pred_ms": 14.254195114661908,
+      "nll": 0.416795551776886,
+      "brier": 0.23214728848332852,
+      "ece10": 0.034955896914298894,
+      "mean_confidence": 0.8363412022590637,
+      "prob_recalc_max_abs_diff": 3.928004854714118e-08,
+      "max_val_accuracy": 0.8433497548103333,
+      "max_val_accuracy_epoch": 21,
+      "train_acc_at_best": 0.813238799571991,
+      "val_acc_at_best": 0.8374384045600891,
+      "acc_gap_at_best": -0.024199604988098145,
+      "train_loss_at_best": 0.6186142563819885,
+      "val_loss_at_best": 0.5508543252944946,
+      "loss_gap_at_best": 0.0677599310874939,
+      "lr_at_best": 0.0010000000474974,
+      "final_lr": 0.0010000000474974,
+      "class_metrics": {
+        "glioma": {
+          "precision": 0.8903508771929824,
+          "recall": 0.712280701754386,
+          "f1": 0.7914230019493177,
+          "support": 285
+        },
+        "meningioma": {
+          "precision": 0.7389705882352942,
+          "recall": 0.75,
+          "f1": 0.7444444444444445,
+          "support": 268
+        },
+        "notumor": {
+          "precision": 0.8917525773195877,
+          "recall": 0.9558011049723756,
+          "f1": 0.9226666666666666,
+          "support": 181
+        },
+        "pituitary": {
+          "precision": 0.8504672897196262,
+          "recall": 0.9715302491103204,
+          "f1": 0.9069767441860463,
+          "support": 281
+        }
+      },
+      "confusion_matrix": [
+        [
+          203,
+          64,
+          7,
+          11
+        ],
+        [
+          24,
+          201,
+          11,
+          32
+        ],
+        [
+          1,
+          2,
+          173,
+          5
+        ],
+        [
+          0,
+          5,
+          3,
+          273
+        ]
+      ],
+      "model_sha256": "92cf6c6dc0a31d51a9b375b43005f2ca312c69a112506050b2150021deb3df37",
+      "trainable_backbone_layers": [],
+      "bn_trainable_layers": [],
+      "protocol": "DENSENET121-V4-FAIR-DEVELOPMENT-V1.1",
+      "test_used": false,
+      "test_generator": false,
+      "test_bytes": false,
+      "archive_sha256": "65dab08111c8d7245c18fb3d9aa1b050d722c1c590c9b44c64d7b4078d29cac7",
+      "file_count": 23,
+      "manifest_entries": 22,
+      "manifest_ok": true,
+      "split_fingerprints": {
+        "dataset_version": "V4",
+        "train_images": 4230,
+        "validation_images": 1015,
+        "test_images": 1227,
+        "train_filename_sha256": "805ffe8092176e05b91ace9122c6943d937d1bf64186827f9ec75d50ebc20e52",
+        "validation_filename_sha256": "067516d869a807fc33a23272b1787b7106ac9edd0d1e1fd6b861525f98edf0ab",
+        "test_filename_sha256": "43b73eeb087ad4aaad0beac803b795bda0f6617ebeca1587760da7d15d5b37eb",
+        "test_used": false
+      }
+    },
+    {
+      "id": "DN121-FT-LR00001",
+      "mode": "fine_tune",
+      "fine_tune_lr": 1e-05,
+      "accuracy": 0.9270935960591133,
+      "macro_f1": 0.9289488701579782,
+      "weighted_f1": 0.9266978798827356,
+      "errors": 74,
+      "min_val_loss": 0.3603685796260834,
+      "checkpoint_epoch": 26,
+      "epochs_ran": 41,
+      "params": 7333316,
+      "trainable_params": 2425732,
+      "gflops": 0.463143936,
+      "warmup_seconds": 1031.726634979248,
+      "candidate_seconds": 1518.5776844024658,
+      "effective_seconds": 2550.304319381714,
+      "pred_ms": 14.048555449311957,
+      "nll": 0.25009432435035706,
+      "brier": 0.11313344987503479,
+      "ece10": 0.02912794172470208,
+      "mean_confidence": 0.9562215805053711,
+      "prob_recalc_max_abs_diff": 5.154771998139296e-08,
+      "max_val_accuracy": 0.931034505367279,
+      "max_val_accuracy_epoch": 40,
+      "train_acc_at_best": 0.9692671298980712,
+      "val_acc_at_best": 0.9270936250686646,
+      "acc_gap_at_best": 0.04217350482940663,
+      "train_loss_at_best": 0.2085580974817276,
+      "val_loss_at_best": 0.3603685796260834,
+      "loss_gap_at_best": -0.15181048214435577,
+      "lr_at_best": 4.999999873689376e-06,
+      "final_lr": 1.249999968422344e-06,
+      "class_metrics": {
+        "glioma": {
+          "precision": 0.92619926199262,
+          "recall": 0.8807017543859649,
+          "f1": 0.9028776978417268,
+          "support": 285
+        },
+        "meningioma": {
+          "precision": 0.8847583643122676,
+          "recall": 0.8880597014925373,
+          "f1": 0.8864059590316573,
+          "support": 268
+        },
+        "notumor": {
+          "precision": 0.945945945945946,
+          "recall": 0.9668508287292816,
+          "f1": 0.9562841530054644,
+          "support": 181
+        },
+        "pituitary": {
+          "precision": 0.9551724137931036,
+          "recall": 0.9857651245551602,
+          "f1": 0.9702276707530648,
+          "support": 281
+        }
+      },
+      "confusion_matrix": [
+        [
+          251,
+          28,
+          3,
+          3
+        ],
+        [
+          16,
+          238,
+          6,
+          8
+        ],
+        [
+          3,
+          1,
+          175,
+          2
+        ],
+        [
+          1,
+          2,
+          1,
+          277
+        ]
+      ],
+      "model_sha256": "89846375c935ada3f188dc5b2da123396e75a4e93d7099b99c868e69bc7953f0",
+      "trainable_backbone_layers": [
+        "conv5_block1_1_conv",
+        "conv5_block1_2_conv",
+        "conv5_block2_1_conv",
+        "conv5_block2_2_conv",
+        "conv5_block3_1_conv",
+        "conv5_block3_2_conv",
+        "conv5_block4_1_conv",
+        "conv5_block4_2_conv",
+        "conv5_block5_1_conv",
+        "conv5_block5_2_conv",
+        "conv5_block6_1_conv",
+        "conv5_block6_2_conv",
+        "conv5_block7_1_conv",
+        "conv5_block7_2_conv",
+        "conv5_block8_1_conv",
+        "conv5_block8_2_conv",
+        "conv5_block9_1_conv",
+        "conv5_block9_2_conv",
+        "conv5_block10_1_conv",
+        "conv5_block10_2_conv",
+        "conv5_block11_1_conv",
+        "conv5_block11_2_conv",
+        "conv5_block12_1_conv",
+        "conv5_block12_2_conv",
+        "conv5_block13_1_conv",
+        "conv5_block13_2_conv",
+        "conv5_block14_1_conv",
+        "conv5_block14_2_conv",
+        "conv5_block15_1_conv",
+        "conv5_block15_2_conv",
+        "conv5_block16_1_conv",
+        "conv5_block16_2_conv"
+      ],
+      "bn_trainable_layers": [],
+      "protocol": "DENSENET121-V4-FAIR-DEVELOPMENT-V1.1",
+      "test_used": false,
+      "test_generator": false,
+      "test_bytes": false,
+      "archive_sha256": "89b2ca572e8529e589b30b422d7db1301a65e9c3f330ad7dd22759d146468e01",
+      "file_count": 23,
+      "manifest_entries": 22,
+      "manifest_ok": true,
+      "split_fingerprints": {
+        "dataset_version": "V4",
+        "train_images": 4230,
+        "validation_images": 1015,
+        "test_images": 1227,
+        "train_filename_sha256": "805ffe8092176e05b91ace9122c6943d937d1bf64186827f9ec75d50ebc20e52",
+        "validation_filename_sha256": "067516d869a807fc33a23272b1787b7106ac9edd0d1e1fd6b861525f98edf0ab",
+        "test_filename_sha256": "43b73eeb087ad4aaad0beac803b795bda0f6617ebeca1587760da7d15d5b37eb",
+        "test_used": false
+      }
+    },
+    {
+      "id": "DN121-FT-LR00003",
+      "mode": "fine_tune",
+      "fine_tune_lr": 3e-05,
+      "accuracy": 0.9142857142857143,
+      "macro_f1": 0.9163411776516153,
+      "weighted_f1": 0.9133009418995456,
+      "errors": 87,
+      "min_val_loss": 0.3670538365840912,
+      "checkpoint_epoch": 14,
+      "epochs_ran": 29,
+      "params": 7333316,
+      "trainable_params": 2425732,
+      "gflops": 0.463143936,
+      "warmup_seconds": 1031.726634979248,
+      "candidate_seconds": 1052.529551267624,
+      "effective_seconds": 2084.256186246872,
+      "pred_ms": 13.603227831459986,
+      "nll": 0.26256030797958374,
+      "brier": 0.11907419888337929,
+      "ece10": 0.041614678722297,
+      "mean_confidence": 0.9559003710746765,
+      "prob_recalc_max_abs_diff": 6.278377214646857e-08,
+      "max_val_accuracy": 0.935960590839386,
+      "max_val_accuracy_epoch": 20,
+      "train_acc_at_best": 0.9600473046302797,
+      "val_acc_at_best": 0.9142857193946838,
+      "acc_gap_at_best": 0.045761585235595814,
+      "train_loss_at_best": 0.2244541496038437,
+      "val_loss_at_best": 0.3670538365840912,
+      "loss_gap_at_best": -0.1425996869802475,
+      "lr_at_best": 1.4999999621068127e-05,
+      "final_lr": 3.749999905267032e-06,
+      "class_metrics": {
+        "glioma": {
+          "precision": 0.9094202898550724,
+          "recall": 0.8807017543859649,
+          "f1": 0.8948306595365418,
+          "support": 285
+        },
+        "meningioma": {
+          "precision": 0.8853754940711462,
+          "recall": 0.835820895522388,
+          "f1": 0.8598848368522073,
+          "support": 268
+        },
+        "notumor": {
+          "precision": 0.9408602150537636,
+          "recall": 0.9668508287292816,
+          "f1": 0.9536784741144414,
+          "support": 181
+        },
+        "pituitary": {
+          "precision": 0.9266666666666666,
+          "recall": 0.98932384341637,
+          "f1": 0.9569707401032702,
+          "support": 281
+        }
+      },
+      "confusion_matrix": [
+        [
+          251,
+          27,
+          4,
+          3
+        ],
+        [
+          22,
+          224,
+          6,
+          16
+        ],
+        [
+          3,
+          0,
+          175,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          278
+        ]
+      ],
+      "model_sha256": "998337c7e3ca29c4ff6d5ec8a9f738872b7c7598b2a3204549939867f032b848",
+      "trainable_backbone_layers": [
+        "conv5_block1_1_conv",
+        "conv5_block1_2_conv",
+        "conv5_block2_1_conv",
+        "conv5_block2_2_conv",
+        "conv5_block3_1_conv",
+        "conv5_block3_2_conv",
+        "conv5_block4_1_conv",
+        "conv5_block4_2_conv",
+        "conv5_block5_1_conv",
+        "conv5_block5_2_conv",
+        "conv5_block6_1_conv",
+        "conv5_block6_2_conv",
+        "conv5_block7_1_conv",
+        "conv5_block7_2_conv",
+        "conv5_block8_1_conv",
+        "conv5_block8_2_conv",
+        "conv5_block9_1_conv",
+        "conv5_block9_2_conv",
+        "conv5_block10_1_conv",
+        "conv5_block10_2_conv",
+        "conv5_block11_1_conv",
+        "conv5_block11_2_conv",
+        "conv5_block12_1_conv",
+        "conv5_block12_2_conv",
+        "conv5_block13_1_conv",
+        "conv5_block13_2_conv",
+        "conv5_block14_1_conv",
+        "conv5_block14_2_conv",
+        "conv5_block15_1_conv",
+        "conv5_block15_2_conv",
+        "conv5_block16_1_conv",
+        "conv5_block16_2_conv"
+      ],
+      "bn_trainable_layers": [],
+      "protocol": "DENSENET121-V4-FAIR-DEVELOPMENT-V1.1",
+      "test_used": false,
+      "test_generator": false,
+      "test_bytes": false,
+      "archive_sha256": "d9645eacd59d1802813f232113195511298408a278794ec0cb1f418a71b6d1e9",
+      "file_count": 23,
+      "manifest_entries": 22,
+      "manifest_ok": true,
+      "split_fingerprints": {
+        "dataset_version": "V4",
+        "train_images": 4230,
+        "validation_images": 1015,
+        "test_images": 1227,
+        "train_filename_sha256": "805ffe8092176e05b91ace9122c6943d937d1bf64186827f9ec75d50ebc20e52",
+        "validation_filename_sha256": "067516d869a807fc33a23272b1787b7106ac9edd0d1e1fd6b861525f98edf0ab",
+        "test_filename_sha256": "43b73eeb087ad4aaad0beac803b795bda0f6617ebeca1587760da7d15d5b37eb",
+        "test_used": false
+      }
+    },
+    {
+      "id": "DN121-FT-LR00010",
+      "mode": "fine_tune",
+      "fine_tune_lr": 0.0001,
+      "accuracy": 0.9231527093596059,
+      "macro_f1": 0.9249815394609056,
+      "weighted_f1": 0.9229960114177437,
+      "errors": 78,
+      "min_val_loss": 0.33516985177993774,
+      "checkpoint_epoch": 13,
+      "epochs_ran": 28,
+      "params": 7333316,
+      "trainable_params": 2425732,
+      "gflops": 0.463143936,
+      "warmup_seconds": 1031.726634979248,
+      "candidate_seconds": 1029.997046470642,
+      "effective_seconds": 2061.72368144989,
+      "pred_ms": 13.778818534512824,
+      "nll": 0.25002244114875793,
+      "brier": 0.117181655597204,
+      "ece10": 0.021464552579842207,
+      "mean_confidence": 0.9400095343589783,
+      "prob_recalc_max_abs_diff": 4.973363088023319e-08,
+      "max_val_accuracy": 0.9507389068603516,
+      "max_val_accuracy_epoch": 27,
+      "train_acc_at_best": 0.9399527311325072,
+      "val_acc_at_best": 0.9231526851654052,
+      "acc_gap_at_best": 0.01680004596710205,
+      "train_loss_at_best": 0.2458660900592804,
+      "val_loss_at_best": 0.3351698517799377,
+      "loss_gap_at_best": -0.0893037617206573,
+      "lr_at_best": 9.999999747378752e-05,
+      "final_lr": 2.499999936844688e-05,
+      "class_metrics": {
+        "glioma": {
+          "precision": 0.9272727272727272,
+          "recall": 0.8947368421052632,
+          "f1": 0.9107142857142856,
+          "support": 285
+        },
+        "meningioma": {
+          "precision": 0.8777777777777778,
+          "recall": 0.8843283582089553,
+          "f1": 0.8810408921933085,
+          "support": 268
+        },
+        "notumor": {
+          "precision": 0.9502762430939228,
+          "recall": 0.9502762430939228,
+          "f1": 0.9502762430939228,
+          "support": 181
+        },
+        "pituitary": {
+          "precision": 0.944636678200692,
+          "recall": 0.9715302491103204,
+          "f1": 0.9578947368421052,
+          "support": 281
+        }
+      },
+      "confusion_matrix": [
+        [
+          255,
+          26,
+          3,
+          1
+        ],
+        [
+          16,
+          237,
+          2,
+          13
+        ],
+        [
+          4,
+          3,
+          172,
+          2
+        ],
+        [
+          0,
+          4,
+          4,
+          273
+        ]
+      ],
+      "model_sha256": "ff2c7bfa51256d123c4b93a28bcf7ed7072577752cff52aab4aee5f5aae6b2f4",
+      "trainable_backbone_layers": [
+        "conv5_block1_1_conv",
+        "conv5_block1_2_conv",
+        "conv5_block2_1_conv",
+        "conv5_block2_2_conv",
+        "conv5_block3_1_conv",
+        "conv5_block3_2_conv",
+        "conv5_block4_1_conv",
+        "conv5_block4_2_conv",
+        "conv5_block5_1_conv",
+        "conv5_block5_2_conv",
+        "conv5_block6_1_conv",
+        "conv5_block6_2_conv",
+        "conv5_block7_1_conv",
+        "conv5_block7_2_conv",
+        "conv5_block8_1_conv",
+        "conv5_block8_2_conv",
+        "conv5_block9_1_conv",
+        "conv5_block9_2_conv",
+        "conv5_block10_1_conv",
+        "conv5_block10_2_conv",
+        "conv5_block11_1_conv",
+        "conv5_block11_2_conv",
+        "conv5_block12_1_conv",
+        "conv5_block12_2_conv",
+        "conv5_block13_1_conv",
+        "conv5_block13_2_conv",
+        "conv5_block14_1_conv",
+        "conv5_block14_2_conv",
+        "conv5_block15_1_conv",
+        "conv5_block15_2_conv",
+        "conv5_block16_1_conv",
+        "conv5_block16_2_conv"
+      ],
+      "bn_trainable_layers": [],
+      "protocol": "DENSENET121-V4-FAIR-DEVELOPMENT-V1.1",
+      "test_used": false,
+      "test_generator": false,
+      "test_bytes": false,
+      "archive_sha256": "4451f810c39f3b7fae9ee6c01f248c3857b734c111441a8e0666c2d21c3969c9",
+      "file_count": 23,
+      "manifest_entries": 22,
+      "manifest_ok": true,
+      "split_fingerprints": {
+        "dataset_version": "V4",
+        "train_images": 4230,
+        "validation_images": 1015,
+        "test_images": 1227,
+        "train_filename_sha256": "805ffe8092176e05b91ace9122c6943d937d1bf64186827f9ec75d50ebc20e52",
+        "validation_filename_sha256": "067516d869a807fc33a23272b1787b7106ac9edd0d1e1fd6b861525f98edf0ab",
+        "test_filename_sha256": "43b73eeb087ad4aaad0beac803b795bda0f6617ebeca1587760da7d15d5b37eb",
+        "test_used": false
+      }
+    }
+  ],
+  "cochran_q": {
+    "statistic": 128.07692307692307,
+    "df": 3,
+    "p": 1.4043555297839572e-27
+  },
+  "pairwise_candidate_tests": [
+    {
+      "a": "DN121-FROZEN",
+      "b": "DN121-FT-LR00001",
+      "a_correct_b_wrong": 13,
+      "a_wrong_b_correct": 104,
+      "mcnemar_p": 8.490021806129161e-19,
+      "prediction_agreement": 0.8768472906403941,
+      "holm_p": 5.094013083677497e-18,
+      "holm_sig": true
+    },
+    {
+      "a": "DN121-FROZEN",
+      "b": "DN121-FT-LR00003",
+      "a_correct_b_wrong": 17,
+      "a_wrong_b_correct": 95,
+      "mcnemar_p": 2.507729768138009e-14,
+      "prediction_agreement": 0.8778325123152709,
+      "holm_p": 1.201820027042229e-13,
+      "holm_sig": true
+    },
+    {
+      "a": "DN121-FROZEN",
+      "b": "DN121-FT-LR00010",
+      "a_correct_b_wrong": 25,
+      "a_wrong_b_correct": 112,
+      "mcnemar_p": 2.403640054084458e-14,
+      "prediction_agreement": 0.8551724137931035,
+      "holm_p": 1.201820027042229e-13,
+      "holm_sig": true
+    },
+    {
+      "a": "DN121-FT-LR00001",
+      "b": "DN121-FT-LR00003",
+      "a_correct_b_wrong": 27,
+      "a_wrong_b_correct": 14,
+      "mcnemar_p": 0.05958388801809633,
+      "prediction_agreement": 0.9536945812807882,
+      "holm_p": 0.178751664054289,
+      "holm_sig": false
+    },
+    {
+      "a": "DN121-FT-LR00001",
+      "b": "DN121-FT-LR00010",
+      "a_correct_b_wrong": 26,
+      "a_wrong_b_correct": 22,
+      "mcnemar_p": 0.6654658120766188,
+      "prediction_agreement": 0.948768472906404,
+      "holm_p": 0.6654658120766188,
+      "holm_sig": false
+    },
+    {
+      "a": "DN121-FT-LR00003",
+      "b": "DN121-FT-LR00010",
+      "a_correct_b_wrong": 28,
+      "a_wrong_b_correct": 37,
+      "mcnemar_p": 0.3210841356849955,
+      "prediction_agreement": 0.9310344827586207,
+      "holm_p": 0.642168271369991,
+      "holm_sig": false
+    }
+  ],
+  "winner_vs_runner_bootstrap": {
+    "delta_macro_f1_mean": 0.004029666400685044,
+    "delta_macro_f1_ci95": [
+      -0.008817792794675202,
+      0.017190029626894344
+    ],
+    "delta_accuracy_mean": 0.004009852216748768,
+    "delta_accuracy_ci95": [
+      -0.00886699507389166,
+      0.017733990147783207
+    ]
+  },
+  "winner_vs_resnet50": {
+    "mcnemar": {
+      "a_only_correct": 34,
+      "b_only_correct": 41,
+      "p": 0.48868297090314317,
+      "prediction_agreement": 0.9172413793103448
+    },
+    "bootstrap": {
+      "delta_macro_f1_mean": -0.0061914121287401985,
+      "delta_macro_f1_ci95": [
+        -0.02286478528248063,
+        0.010134523690417618
+      ],
+      "delta_accuracy_mean": -0.0068600985221674874,
+      "delta_accuracy_ci95": [
+        -0.02364532019704435,
+        0.009852216748768461
+      ]
+    },
+    "delta_macro_f1": -0.00624295758047011,
+    "delta_accuracy": -0.006896551724137834
+  },
+  "winner_vs_custom_cnn": {
+    "mcnemar": {
+      "a_only_correct": 14,
+      "b_only_correct": 56,
+      "p": 4.3028401315359276e-07,
+      "prediction_agreement": 0.9270935960591133
+    },
+    "bootstrap": {
+      "delta_macro_f1_mean": -0.03973869832952712,
+      "delta_macro_f1_ci95": [
+        -0.05549983017466055,
+        -0.02489557363000773
+      ],
+      "delta_accuracy_mean": -0.04130916256157635,
+      "delta_accuracy_ci95": [
+        -0.05714285714285716,
+        -0.026600985221674867
+      ]
+    },
+    "delta_macro_f1": -0.039820854148113316,
+    "delta_accuracy": -0.04137931034482756
+  },
+  "reference_validation": {
+    "custom_cnn": {
+      "macro_f1": 0.9687697243060915,
+      "accuracy": 0.9684729064039409,
+      "weighted_f1": 0.9683816648059321,
+      "errors": 32,
+      "params": 691940,
+      "gflops": 0.041878528,
+      "pred_ms": 4.735432469786094
+    },
+    "resnet50": {
+      "macro_f1": 0.9351918277384483,
+      "accuracy": 0.9339901477832512,
+      "weighted_f1": 0.9339874660350395,
+      "errors": 67,
+      "params": 24145668,
+      "gflops": 0.630653952,
+      "pred_ms": 11.235994893341816
+    }
+  },
+  "resource_ratios": {
+    "dn_over_cnn_params": 10.598196375408273,
+    "dn_over_cnn_gflops": 11.059221947820134,
+    "r50_over_dn_params": 3.292598873415519,
+    "r50_over_dn_gflops": 1.361680253112501
+  },
+  "selection_rule": "Primary validation Macro F1; secondary validation accuracy; checkpoint within run = minimum validation loss",
+  "next_step": "10-seed stability of DN121-FT-LR00001; no seed selection; test remains sealed"
+}
