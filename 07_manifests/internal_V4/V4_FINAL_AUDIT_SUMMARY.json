@@ -1,0 +1,33 @@
+{
+  "audit_version": "V4-FINAL-CLEARANCE-V1",
+  "v4_total_images": 6472,
+  "v4_split_counts": {
+    "train": 4230,
+    "validation": 1015,
+    "test": 1227
+  },
+  "v4_filename_fingerprints": {
+    "train": "805ffe8092176e05b91ace9122c6943d937d1bf64186827f9ec75d50ebc20e52",
+    "validation": "067516d869a807fc33a23272b1787b7106ac9edd0d1e1fd6b861525f98edf0ab",
+    "test": "43b73eeb087ad4aaad0beac803b795bda0f6617ebeca1587760da7d15d5b37eb"
+  },
+  "exact_cross_split_duplicate_groups": 0,
+  "phash_candidate_pairs": 5643,
+  "embedding_candidate_pairs": 394,
+  "strict_residual_cross_split_pairs": 0,
+  "strong_residual_cross_split_pairs": 0,
+  "historical_development_overlap_paths_remaining": 0,
+  "prior_v3_strong_pairs_still_intact": 0,
+  "pass_conditions": {
+    "exact_cross_split_duplicate_groups_zero": true,
+    "strict_residual_pairs_zero": true,
+    "strong_residual_pairs_zero": true,
+    "historical_development_overlap_zero": true,
+    "prior_v3_strong_pairs_intact_zero": true
+  },
+  "final_clearance_pass": true,
+  "study_model_loaded": false,
+  "test_performance_evaluated": false,
+  "patient_level_independence_verified": false,
+  "patient_level_note": "Patient identifiers were unavailable, so patient-level independence cannot be proven from images alone."
+}
