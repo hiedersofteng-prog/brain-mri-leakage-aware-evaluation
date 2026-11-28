@@ -1,0 +1,16 @@
+{
+  "locked_rows": 1952,
+  "candidate_rows": 1952,
+  "path_symmetric_difference": 0,
+  "class_mismatches": 0,
+  "byte_sha256_mismatches": 0,
+  "normalized_sha256_mismatches": 0,
+  "phash64_text_mismatches": 378,
+  "source_csv_sha256": "5457abb787f7cccce96682c6ab9190657da19bccc7fd2f8f35dd161d22f40de7",
+  "exclusion_counts": {
+    "exact_or_normalized_V4_overlap": 3261,
+    "ambiguous_near_V4_conservative_exclusion": 395,
+    "confirmed_near_V4": 333,
+    "non_target_class": 3
+  }
+}
