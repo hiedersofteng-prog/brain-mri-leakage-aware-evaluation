@@ -1,0 +1,2 @@
+Original frozen CSV bytes extracted from B1_Gate1_Verified_Preflight_and_Inference_Package(1).zip.
+V4_TEST and PRADEEP_E1 compared with E0_EXTERNAL_AUDIT_RESULTS(4).zip master and Pradeep audited manifests respectively. BDNEURO_E2 compared with E2_BDNEURO_CONSERVATIVE_LOCKED_MANIFEST(2).csv. All relative paths, canonical classes and byte SHA-256 fields agree. No original image bytes rehashed. Later post hoc audits remain separate. No MRI images included.

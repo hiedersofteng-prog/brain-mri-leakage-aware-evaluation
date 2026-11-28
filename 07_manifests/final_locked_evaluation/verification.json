@@ -1,0 +1,38 @@
+{
+  "source": "B1_Gate1_Verified_Preflight_and_Inference_Package(1).zip",
+  "checks": {
+    "V4_TEST": {
+      "membership": {
+        "both": 1227,
+        "left_only": 0,
+        "right_only": 0
+      },
+      "canonical_class": 0,
+      "byte_sha256": 0
+    },
+    "PRADEEP_E1": {
+      "membership": {
+        "both": 10000,
+        "left_only": 0,
+        "right_only": 0
+      },
+      "canonical_class": 0,
+      "byte_sha256": 0
+    },
+    "BDNEURO_E2": {
+      "membership": {
+        "both": 1952,
+        "left_only": 0,
+        "right_only": 0
+      },
+      "canonical_class": 0,
+      "byte_sha256": 0
+    }
+  },
+  "sha256": {
+    "V4_TEST.csv": "57ed8922f6a0db5bc1297f6f09b867fac5fe489f4dea0f455816b98203cb552b",
+    "PRADEEP_E1.csv": "4fd50b3fde5ac7252e28746fec5656668737e0020db87c4bc6336e391ed187b8",
+    "BDNEURO_E2.csv": "225db6e2f7c7ef83f7b6e57049b5e0d51513293e639754469f7604dd5ed80e96"
+  },
+  "limitation": "Archived record agreement only; original image bytes not rehashed."
+}
